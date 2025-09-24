@@ -65,32 +65,63 @@ export default function Resume() {
             </div>
           </div>
           <div className="col-span-3">
-            <div className="text-sm mb-6 leading-relaxed text-gray-800">
-              토스 내 180개 이상의 서비스에서 사용하는 디자인 시스템 TDS를
-              유지보수하고 있습니다. 그 중에서도 주로 React Native, React
-              환경에서 동작하는 인터렉션 라이브러리를 다루고 있습니다.
-            </div>
-
             <div className="mb-6">
-              <div className="font-bold mb-2 text-base">나만의 넘겨리 찾기</div>
-              <div className="text-sm mb-3 text-gray-600 font-medium">
-                2024.11 - 2024.12
+              <div className="font-bold mb-2 text-base">
+                주니어 현직자와 구직자가 1:1 화상 멘토링(커피챗)을 진행할 수
+                있는 웹 서비스
               </div>
-              <div className="text-sm mb-2 leading-relaxed">
-                - 심플리시 플루우 및 드래그/스와이프 인터렉션 구현
+              <div className="text-sm mb-3 text-gray-600 font-medium flex gap-3">
+                <a
+                  href="https://github.com/Coffee-Commit/Crema_Frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="no-underline hover:text-black transition-colors"
+                >
+                  GitHub
+                </a>
+                <span>|</span>
+                <a
+                  href="https://youtu.be/Mw2rVH66TLg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="no-underline hover:text-black transition-colors"
+                >
+                  시연영상
+                </a>
               </div>
               <div className="text-sm mb-4 leading-relaxed">
-                - 창작장애인/시각장애인 접근성 대응
+                - Google·Kakao OAuth2 소셜 로그인, HttpOnly 쿠키 기반 인증,
+                Zustand persist로 세션 유지 및 상태 관리 구현
+              </div>
+              <div className="text-sm mb-4 leading-relaxed">
+                - 선배/후배 권한에 따라 화면·로직 분기,
+                예약(신청·승인·거절·취소)과 후기(작성·수정·삭제·별점) 모듈 개발
+              </div>
+              <div className="text-sm mb-4 leading-relaxed">
+                - PD와 협업해 디자인 시스템을 정의하해 Tailwind 기반 전역
+                스타일을(Global.css, utilities.css)을 적용.
               </div>
               <div className="flex gap-2 flex-wrap">
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
                   #React
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  # Next.js
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
                   #TypeScript
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #A11y
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Tailwind CSS
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Zustand
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #OpenVidu
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Figma
                 </span>
               </div>
             </div>
@@ -112,32 +143,67 @@ export default function Resume() {
             </div>
           </div>
           <div className="col-span-3">
-            <div className="text-sm mb-6 leading-relaxed text-gray-800">
-              토스 내 180개 이상의 서비스에서 사용하는 디자인 시스템 TDS를
-              유지보수하고 있습니다. 그 중에서도 주로 React Native, React
-              환경에서 동작하는 인터렉션 라이브러리를 다루고 있습니다.
-            </div>
-
             <div className="mb-6">
-              <div className="font-bold mb-2 text-base">나만의 넘겨리 찾기</div>
-              <div className="text-sm mb-3 text-gray-600 font-medium">
-                2024.11 - 2024.12
+              <div className="font-bold mb-2 text-base">
+                독서 이력 관리 웹 애플리케이션 서비스
+              </div>
+              <div className="text-sm mb-3 text-gray-600 font-medium flex gap-3">
+                <a
+                  href="https://github.com/DEEPDIVE-BookJuck-BookJuck/BookJuck-BookJuck"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="no-underline hover:text-black transition-colors"
+                >
+                  GitHub
+                </a>
+                <span>|</span>
+                <a
+                  href="https://www.youtube.com/watch?v=zBvSCgmZfVY&feature=youtu.be"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="no-underline hover:text-black transition-colors"
+                >
+                  시연영상
+                </a>
               </div>
               <div className="text-sm mb-2 leading-relaxed">
-                - 심플리시 플루우 및 드래그/스와이프 인터렉션 구현
+                - 독서 기록 관리, 베스트셀러 검색, 독후감 작성까지 지원하는
+                웹앱.
               </div>
-              <div className="text-sm mb-4 leading-relaxed">
-                - 창작장애인/시각장애인 접근성 대응
+              <div className="text-sm mb-2 leading-relaxed">
+                - 팀 기획·Git Flow 브랜치 전략·디자인 시스템 도입 주도
+              </div>
+              <div className="text-sm mb-2 leading-relaxed">
+                - 스켈레톤 UI, 로딩·에러·Empty state 처리로 UX 고도화
+              </div>
+              <div className="text-sm mb-2 leading-relaxed">
+                - 내 서재, 독후감 페이지 화면 및 기능 개발
+              </div>
+              <div className="text-sm mb-2 leading-relaxed">
+                - 태그 입력 시 IME 조합 오류 및 중복 입력 문제를 해결하고, 무한
+                스크롤 초기화 버그를 offset ref 관리로 개선
               </div>
               <div className="flex gap-2 flex-wrap">
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
                   #React
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  # Next.js
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
                   #TypeScript
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #A11y
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Tailwind CSS
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Zustand
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #알라딘 Open API
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Figma
                 </span>
               </div>
             </div>
@@ -147,9 +213,9 @@ export default function Resume() {
 
       {/* Work Experience - 스페이스플래닝 */}
       <div className="px-8 pb-8">
-        <div className="grid grid-cols-4 gap-8 border-b border-black pb-8">
+        <div className="grid grid-cols-4 gap-8 pb-8">
           <div>
-            <h2 className="text-xl font-bold mb-3 tracking-tight">
+            <h2 className="text-xl font-bold underline mb-3 tracking-tight">
               스페이스플래닝(주)
             </h2>
             <div className="text-sm leading-relaxed">
@@ -159,97 +225,105 @@ export default function Resume() {
             </div>
           </div>
           <div className="col-span-3">
-            <div className="text-sm mb-6 leading-relaxed text-gray-800">
-              토스 내 180개 이상의 서비스에서 사용하는 디자인 시스템 TDS를
-              유지보수하고 있습니다. 그 중에서도 주로 React Native, React
-              환경에서 동작하는 인터렉션 라이브러리를 다루고 있습니다.
-            </div>
-
             <div className="mb-8">
               <div className="font-bold mb-2 text-base">
-                인터렉션 라이브러리 관리
+                반려동물 합법 장례식장 정보 제공 서비스
               </div>
               <div className="text-sm mb-3 text-gray-600 font-medium">
-                2024.05 - Present
+                <a
+                  href="https://funeral-map.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className=" no-underline hover:text-black"
+                >
+                  demo
+                </a>
               </div>
               <div className="text-sm mb-2 leading-relaxed">
-                - 인터렉션 라이브러리 Rally와 다양한 인터렉션 컴포넌트를 React
-                Native와 React 환경에서 구현 및 유지보수
+                - 전국 합법 반려동물 장례식장 위치와 경로 탐색을 제공하는 지도
+                기반 서비스
               </div>
               <div className="text-sm mb-2 leading-relaxed">
-                - 인터렉션 스펙을 코드로 재구현하는 스크립트 작업
+                - Kakao Map API로 장례식장 위치 마커 시각화, Kakao Navi API로
+                사용자 입력 주소 → 장례식장까지의 경로·거리·소요 시간 계산
               </div>
               <div className="text-sm mb-2 leading-relaxed">
-                - 라이브러리 문서화 작업 및 검수
+                - PC·모바일 대응 반응형 UI 설계, 지도 줌/드래그 시 발생하는 성능
+                저하를 옵션 및 상태 업데이트 최소화로 개선
               </div>
               <div className="text-sm mb-4 leading-relaxed">
-                - 어시스턴트 제품 연결 진행
+                - 로딩·에러·Empty state 처리 UI를 구성하여 다양한 상황에서도
+                안정적인 사용자 경험 제공
               </div>
               <div className="flex gap-2 flex-wrap">
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #React Native
-                </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
                   #React
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #TypeScript
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #JavaScript
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #Design System
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #styled-components
                 </span>
-              </div>
-            </div>
-
-            <div className="mb-8">
-              <div className="font-bold mb-2 text-base">
-                Simplicity Season 4
-              </div>
-              <div className="text-sm mb-3 text-gray-600 font-medium">
-                2025.02 - 2025.05
-              </div>
-              <div className="text-sm mb-2 leading-relaxed">
-                - 심플리시 인터렉션 구현
-              </div>
-              <div className="text-sm mb-2 leading-relaxed">
-                - 인터렉션 효율을 고속화할 재사용 가능한 구성 요소 작업
-              </div>
-              <div className="text-sm mb-2 leading-relaxed">
-                - Mobile Safari, Samsung Internet 등 다양한 브라우저 대응
-              </div>
-              <div className="text-sm mb-4 leading-relaxed">
-                - 예외 로드 최적화 작업 및 렌더링 속도 저하 개선
-              </div>
-              <div className="flex gap-2 flex-wrap">
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #React
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Kakao Map API
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #TypeScript
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Kakao Navi API
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Figma
                 </span>
               </div>
             </div>
 
             <div className="mb-6">
-              <div className="font-bold mb-2 text-base">나만의 넘겨리 찾기</div>
-              <div className="text-sm mb-3 text-gray-600 font-medium">
-                2024.11 - 2024.12
+              <div className="font-bold mb-2 text-base">
+                마케팅 랜딩페이지 개발
+              </div>
+              {/* <div className="text-sm mb-3 text-gray-600 font-medium">
+                <a
+                  href="https://funeral-map.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className=" no-underline hover:text-black"
+                >
+                  demo
+                </a>
+              </div> */}
+              <div className="text-sm mb-2 leading-relaxed">
+                - 마케팅 목적의 랜딩페이지 6종을 디자인부터 개발까지 전담
               </div>
               <div className="text-sm mb-2 leading-relaxed">
-                - 심플리시 플루우 및 드래그/스와이프 인터렉션 구현
+                - Hero, CTA, FAQ, 카드 리스트 등 공통 UI 컴포넌트를 재사용
+                가능하게 설계하여 제작 효율성과 유지보수성을 높임
+              </div>
+              <div className="text-sm mb-2 leading-relaxed">
+                - 사내 디자인 시스템을 도입해 전역 스타일(Global 스타일,
+                utilities.css)로 적용, 브랜딩 일관성 확보
+              </div>
+              <div className="text-sm mb-2 leading-relaxed">
+                - Grid/Flex 기반 반응형 레이아웃으로 PC·Tablet·Mobile 환경 지원
               </div>
               <div className="text-sm mb-4 leading-relaxed">
-                - 창작장애인/시각장애인 접근성 대응
+                - Google Tag Manager 연동으로 CTA 클릭, 스크롤 이벤트 등 주요
+                사용자 행동 데이터를 추적할 수 있도록 구현
               </div>
               <div className="flex gap-2 flex-wrap">
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
                   #React
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #TypeScript
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #JavaScript
                 </span>
-                <span className="px-3 py-1 bg-gray-200 text-xs font-medium rounded-sm">
-                  #A11y
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #styled-components
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Figma
+                </span>
+                <span className="px-3 py-1 bg-gray-300 text-xs font-medium rounded-sm">
+                  #Google Tag Manager
                 </span>
               </div>
             </div>
